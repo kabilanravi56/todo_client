@@ -1,0 +1,14 @@
+.home h1{
+    color: rgb(184, 67, 0);
+}
+
+.imghome{
+    height: 500px;
+    width: 1500px;
+}
+
+.img-cont{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
