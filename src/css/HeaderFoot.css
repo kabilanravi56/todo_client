@@ -1,4 +1,4 @@
-.header{
+.header {
     display: flex;
     padding-left: 20px;
     align-items: center;
@@ -6,12 +6,16 @@
     height: 100px;
 }
 
-.logo-cont{
+body{
+    background-color: rgb(218, 213, 211);
+}
+
+.logo-cont {
     display: flex;
     align-items: center;
 }
 
-.header-item li{
+.header-item li {
     color: rgb(255, 255, 255);
     list-style: none;
     font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
@@ -19,17 +23,33 @@
     font-size: medium;
 }
 
-.logo{
+.logo {
     height: 70px;
     width: 70px;
     padding-left: 40px;
 }
 
-.header-item{
+.header-item {
     display: flex;
     justify-content: center;
     align-items: center;
     gap: 30px;
     padding-left: 1200px;
 }
+
+.footer {
+    color: rgb(255, 255, 255);
+    display: flex;
+    padding-left: 600px;
+    align-items: center;
+    background-color: black;
+    height: 50px;
+    margin-top: 50px;
+    font-style: italic;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+
+
 
